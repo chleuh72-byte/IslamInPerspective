@@ -1,0 +1,32 @@
+export const T = {
+  fr: {
+    appName: 'Islam in Perspective',
+    appSub: 'Application éducative',
+    tabs: ['Accueil','Comparer','Prières','Timeline','Quiz'],
+    home: { title: 'Islam in Perspective', about: 'À propos', aboutText: 'Application éducative et respectueuse sur les traditions sunnite et chiite.' },
+    prayer: { title: 'La Prière Comparée', listen: '🔊 Écouter', next: 'Suivant →', prev: '← Précédent' },
+    compare: { title: 'Comparateur', differences: 'Différences', similarities: 'Similitudes', sunni: 'Sunnites', shia: 'Chiites' },
+    timeline: { title: 'Chronologie', sub: '1400 ans d'histoire islamique', all: '🌐 Tous', sunni: '🟢 Sunnites', shia: '🔴 Chiites', common: '✨ Commun' },
+    quiz: { title: 'Quiz', question: 'Question', next: 'Suivant →', result: 'Résultat 🏆', restart: '🔄 Recommencer', levels: ['Débutant','Intermédiaire','Avancé'] },
+  },
+  en: {
+    appName: 'Islam in Perspective',
+    appSub: 'Educational app',
+    tabs: ['Home','Compare','Prayer','Timeline','Quiz'],
+    home: { title: 'Islam in Perspective', about: 'About', aboutText: 'Educational and respectful app about Sunni and Shia traditions.' },
+    prayer: { title: 'Prayer Compared', listen: '🔊 Listen', next: 'Next →', prev: '← Previous' },
+    compare: { title: 'Comparator', differences: 'Differences', similarities: 'Similarities', sunni: 'Sunni', shia: 'Shia' },
+    timeline: { title: 'Timeline', sub: '1400 years of Islamic history', all: '🌐 All', sunni: '🟢 Sunni', shia: '🔴 Shia', common: '✨ Common' },
+    quiz: { title: 'Quiz', question: 'Question', next: 'Next →', result: 'Result 🏆', restart: '🔄 Restart', levels: ['Beginner','Intermediate','Advanced'] },
+  },
+  ar: {
+    appName: 'الإسلام في منظور',
+    appSub: 'تطبيق تعليمي',
+    tabs: ['الرئيسية','مقارنة','الصلاة','التاريخ','اختبار'],
+    home: { title: 'الإسلام في منظور', about: 'حول التطبيق', aboutText: 'تطبيق تعليمي محترم حول التقاليد السنية والشيعية.' },
+    prayer: { title: 'الصلاة مقارنة', listen: '🔊 استمع', next: 'التالي →', prev: '→ السابق' },
+    compare: { title: 'المقارنة', differences: 'الاختلافات', similarities: 'التشابهات', sunni: 'السنة', shia: 'الشيعة' },
+    timeline: { title: 'الجدول الزمني', sub: '1400 سنة من التاريخ الإسلامي', all: '🌐 الكل', sunni: '🟢 السنة', shia: '🔴 الشيعة', common: '✨ مشترك' },
+    quiz: { title: 'اختبار', question: 'سؤال', next: 'التالي →', result: 'النتيجة 🏆', restart: '🔄 إعادة', levels: ['مبتدئ','متوسط','متقدم'] },
+  },
+};
